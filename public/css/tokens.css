@@ -1,0 +1,122 @@
+/* jttends — généré depuis design/tokens.json par bin/build_tokens.php. Ne pas modifier à la main. */
+
+:root {
+  color-scheme: light dark;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-display-xl: 600 56px/60px var(--font-display);
+  --tracking-display-xl: -0.02em;
+  --text-display-lg: 600 40px/46px var(--font-display);
+  --tracking-display-lg: -0.015em;
+  --text-heading-1: 600 28px/34px var(--font-display);
+  --tracking-heading-1: -0.01em;
+  --text-heading-2: 600 22px/28px var(--font-display);
+  --text-body-lg: 400 18px/28px var(--font-sans);
+  --text-body: 400 16px/24px var(--font-sans);
+  --text-body-sm: 400 14px/20px var(--font-sans);
+  --text-label: 600 14px/20px var(--font-sans);
+  --text-caption: 500 13px/18px var(--font-sans);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --duration-fast: 150ms;
+  --duration-base: 280ms;
+  --duration-slow: 480ms;
+  --duration-stagger: 60ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --surface-100: #fbf6ee;
+  --surface-200: #fffdf9;
+  --surface-300: #f1e8da;
+  --ink: #2a211b;
+  --ink-muted: #6b5d52;
+  --line: #e6dac8;
+  --line-strong: #8f7e6b;
+  --brand: #b4472a;
+  --brand-hover: #96371e;
+  --brand-soft: #f6dccf;
+  --on-brand: #ffffff;
+  --forest: #2f5d50;
+  --forest-soft: #dcebe4;
+  --on-forest: #ffffff;
+  --honey: #e3a537;
+  --honey-soft: #f8e6bd;
+  --honey-text: #8a5a00;
+  --on-honey: #2a211b;
+  --danger: #9f1f36;
+  --danger-soft: #f8dde2;
+  --on-danger: #ffffff;
+  --focus-ring: #2f5d50;
+  --shadow-card: 0 1px 2px rgba(42, 33, 27, 0.06), 0 6px 20px -8px rgba(42, 33, 27, 0.16);
+  --shadow-lift: 0 2px 4px rgba(42, 33, 27, 0.08), 0 16px 32px -12px rgba(42, 33, 27, 0.26);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface-100: #1e1713;
+    --surface-200: #2a211b;
+    --surface-300: #17110e;
+    --ink: #f6ece0;
+    --ink-muted: #bfae9c;
+    --line: #3d322a;
+    --line-strong: #8a7a6b;
+    --brand: #e07a5a;
+    --brand-hover: #eb9174;
+    --brand-soft: #4a2a1f;
+    --on-brand: #1e1713;
+    --forest: #7fc2a8;
+    --forest-soft: #1f3a31;
+    --on-forest: #1e1713;
+    --honey: #f0b84e;
+    --honey-soft: #4a3913;
+    --honey-text: #f0b84e;
+    --on-honey: #1e1713;
+    --danger: #f08aa0;
+    --danger-soft: #4a1f2a;
+    --on-danger: #1e1713;
+    --focus-ring: #f0b84e;
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 20px -8px rgba(0, 0, 0, 0.55);
+    --shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.45), 0 16px 32px -12px rgba(0, 0, 0, 0.7);
+  }
+}
+
+:root[data-theme="dark"] {
+  --surface-100: #1e1713;
+  --surface-200: #2a211b;
+  --surface-300: #17110e;
+  --ink: #f6ece0;
+  --ink-muted: #bfae9c;
+  --line: #3d322a;
+  --line-strong: #8a7a6b;
+  --brand: #e07a5a;
+  --brand-hover: #eb9174;
+  --brand-soft: #4a2a1f;
+  --on-brand: #1e1713;
+  --forest: #7fc2a8;
+  --forest-soft: #1f3a31;
+  --on-forest: #1e1713;
+  --honey: #f0b84e;
+  --honey-soft: #4a3913;
+  --honey-text: #f0b84e;
+  --on-honey: #1e1713;
+  --danger: #f08aa0;
+  --danger-soft: #4a1f2a;
+  --on-danger: #1e1713;
+  --focus-ring: #f0b84e;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 20px -8px rgba(0, 0, 0, 0.55);
+  --shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.45), 0 16px 32px -12px rgba(0, 0, 0, 0.7);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}

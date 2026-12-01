@@ -1,0 +1,20 @@
+# Secrets
+config/config.php
+
+# Fichiers envoyés par les utilisateurs
+public/uploads/avatars/*
+!public/uploads/avatars/.gitkeep
+!public/uploads/avatars/.htaccess
+storage/identity/*
+!storage/identity/.gitkeep
+storage/logs/*
+!storage/logs/.gitkeep
+
+# Divers
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Paquet de déploiement généré
+dist/

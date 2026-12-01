@@ -1,0 +1,8 @@
+# Seules des images JPEG re-encodées par GD sont servies ici ; aucun script ne s'exécute.
+Options -Indexes
+<FilesMatch "\.(?i:php\d?|phtml|phar|cgi|pl|py|sh|htaccess)$">
+    Require all denied
+</FilesMatch>
+<FilesMatch "(?<!\.jpg)$">
+    Require all denied
+</FilesMatch>

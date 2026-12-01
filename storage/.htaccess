@@ -1,0 +1,3 @@
+# storage/ ne doit jamais être servi par URL (pièces d'identité, journaux).
+# Ce fichier est une sécurité supplémentaire : en production, storage/ est placé AU-DESSUS de la racine web.
+Require all denied
